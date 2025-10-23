@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Guessing Game</title>
+  </head>
+  <body>
+    <header>
+      <div class="top-header">
+        <button class="again">Again</button>
+        <p class="range">&lt;between 1 and 20&gt;</p>
+      </div>
+      <h1 class="main-heading">Guess The Number</h1>
+      <div class="box">?</div>
+    </header>
+    <main>
+      <section class="container">
+        <div class="player-input">
+          <input type="number" name="guess" id="guess" />
+          <button class="check">Check</button>
+        </div>
+        <div class="player-score">
+          <p class="score status">Start Guessing ...</p>
+          <div class="score-card">
+            <p class="score">
+              💯 Current Score: <span class="current-score"></span>
+            </p>
+            <p class="score">🏆 High Score: <span class="high-score"></span></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
